@@ -1,0 +1,645 @@
+{
+  "project": "Block A, 4-storey residential, 48 units (sample)",
+  "entries": [
+    {
+      "date": "2026-10-12",
+      "weather": "Sunny",
+      "rainfall_mm": 0.0,
+      "work_affected": false,
+      "manpower": {
+        "Site manager": 1,
+        "Engineer": 1,
+        "Supervisor": 1,
+        "General worker": 6,
+        "Concretor": 6,
+        "Steel fixer": 4,
+        "Bar bender": 3,
+        "Plant operator": 2
+      },
+      "plant": {
+        "Piling rig": 1,
+        "Crawler crane": 1,
+        "Excavator": 1
+      },
+      "activities": [
+        {
+          "name": "Bored piling",
+          "progress": 40,
+          "note": "12 of 30 piles done"
+        },
+        {
+          "name": "External drainage",
+          "progress": 10,
+          "note": "trenching at the north boundary"
+        }
+      ],
+      "deliveries": [
+        {
+          "item": "Ready-mix concrete Grade 30",
+          "supplier": "Island Concrete",
+          "quantity": "48 m3"
+        },
+        {
+          "item": "Reinforcement bars T16",
+          "supplier": "NatSteel",
+          "quantity": "12 t"
+        }
+      ],
+      "visitors": [
+        {
+          "name": "Ms Tan",
+          "organisation": "Resident Engineer",
+          "purpose": "weekly site walk"
+        }
+      ],
+      "issues": [],
+      "photos": [
+        "piling-rig-01.jpg",
+        "drainage-trench.jpg"
+      ],
+      "temp_c": 31.5,
+      "remarks": "Piling started on programme. Crane erected without a hitch."
+    },
+    {
+      "date": "2026-10-13",
+      "weather": "Partly cloudy",
+      "rainfall_mm": 0.0,
+      "work_affected": false,
+      "manpower": {
+        "Site manager": 1,
+        "Engineer": 1,
+        "Supervisor": 1,
+        "General worker": 6,
+        "Concretor": 8,
+        "Steel fixer": 4,
+        "Bar bender": 3,
+        "Plant operator": 2
+      },
+      "plant": {
+        "Piling rig": 1,
+        "Crawler crane": 1,
+        "Excavator": 1
+      },
+      "activities": [
+        {
+          "name": "Bored piling",
+          "progress": 55,
+          "note": "17 of 30 piles done"
+        },
+        {
+          "name": "External drainage",
+          "progress": 15
+        }
+      ],
+      "deliveries": [
+        {
+          "item": "Ready-mix concrete Grade 30",
+          "supplier": "Island Concrete",
+          "quantity": "60 m3"
+        }
+      ],
+      "visitors": [],
+      "issues": [],
+      "photos": [
+        "piling-progress.jpg"
+      ],
+      "temp_c": 31.0
+    },
+    {
+      "date": "2026-10-14",
+      "weather": "Light rain",
+      "rainfall_mm": 4.2,
+      "work_affected": true,
+      "manpower": {
+        "Site manager": 1,
+        "Engineer": 1,
+        "Supervisor": 1,
+        "General worker": 5,
+        "Concretor": 6,
+        "Steel fixer": 4,
+        "Bar bender": 2,
+        "Plant operator": 2
+      },
+      "plant": {
+        "Piling rig": 1,
+        "Crawler crane": 1
+      },
+      "activities": [
+        {
+          "name": "Bored piling",
+          "progress": 70,
+          "note": "21 of 30 piles done, stopped at 3pm"
+        },
+        {
+          "name": "Pile caps",
+          "progress": 5,
+          "note": "first cap excavated"
+        },
+        {
+          "name": "External drainage",
+          "progress": 20
+        }
+      ],
+      "deliveries": [
+        {
+          "item": "Ready-mix concrete Grade 30",
+          "supplier": "Island Concrete",
+          "quantity": "36 m3"
+        }
+      ],
+      "visitors": [],
+      "issues": [
+        {
+          "category": "Weather",
+          "description": "Rain stopped piling at 3pm, 2 piles short of the day target"
+        },
+        {
+          "category": "Delivery",
+          "description": "Ready-mix concrete arrived 2 hours late, pour finished after dark"
+        }
+      ],
+      "photos": [
+        "rain-site.jpg"
+      ],
+      "temp_c": 28.5,
+      "remarks": "Concrete arrived late and the pour ran past 7pm. Lighting towers stayed up."
+    },
+    {
+      "date": "2026-10-15",
+      "weather": "Sunny",
+      "rainfall_mm": 0.0,
+      "work_affected": false,
+      "manpower": {
+        "Site manager": 1,
+        "Engineer": 2,
+        "Supervisor": 1,
+        "General worker": 6,
+        "Concretor": 8,
+        "Steel fixer": 5,
+        "Bar bender": 3,
+        "Plant operator": 2,
+        "Carpenter": 4
+      },
+      "plant": {
+        "Piling rig": 1,
+        "Crawler crane": 1,
+        "Excavator": 2
+      },
+      "activities": [
+        {
+          "name": "Bored piling",
+          "progress": 90,
+          "note": "27 of 30 piles done"
+        },
+        {
+          "name": "Pile caps",
+          "progress": 15,
+          "note": "3 caps excavated"
+        },
+        {
+          "name": "External drainage",
+          "progress": 30,
+          "note": "pipe laying started"
+        }
+      ],
+      "deliveries": [
+        {
+          "item": "Ready-mix concrete Grade 30",
+          "supplier": "Island Concrete",
+          "quantity": "72 m3"
+        },
+        {
+          "item": "Formwork timber",
+          "supplier": "Buildmate",
+          "quantity": "40 sheets"
+        }
+      ],
+      "visitors": [
+        {
+          "name": "Mr Lee",
+          "organisation": "Structural Engineer",
+          "purpose": "checked pile records"
+        }
+      ],
+      "issues": [
+        {
+          "category": "Plant",
+          "description": "Piling rig hydraulic leak, 3 hours down while the seal was changed"
+        }
+      ],
+      "photos": [
+        "pile-caps.jpg",
+        "rig-repair.jpg"
+      ],
+      "temp_c": 32.0
+    },
+    {
+      "date": "2026-10-16",
+      "weather": "Cloudy",
+      "rainfall_mm": 0.0,
+      "work_affected": false,
+      "manpower": {
+        "Site manager": 1,
+        "Engineer": 1,
+        "Supervisor": 1,
+        "General worker": 6,
+        "Concretor": 6,
+        "Steel fixer": 4,
+        "Bar bender": 3,
+        "Plant operator": 2,
+        "Carpenter": 4
+      },
+      "plant": {
+        "Piling rig": 1,
+        "Crawler crane": 1,
+        "Excavator": 1
+      },
+      "activities": [
+        {
+          "name": "Bored piling",
+          "progress": 100,
+          "note": "all 30 piles done"
+        },
+        {
+          "name": "Pile caps",
+          "progress": 30,
+          "note": "6 caps excavated"
+        },
+        {
+          "name": "Ground beams",
+          "progress": 10,
+          "note": "first beam trench opened"
+        },
+        {
+          "name": "External drainage",
+          "progress": 40
+        }
+      ],
+      "deliveries": [
+        {
+          "item": "Ready-mix concrete Grade 30",
+          "supplier": "Island Concrete",
+          "quantity": "42 m3"
+        }
+      ],
+      "visitors": [
+        {
+          "name": "Ms Tan",
+          "organisation": "Resident Engineer",
+          "purpose": "signed off the piling records"
+        }
+      ],
+      "issues": [],
+      "photos": [
+        "last-pile.jpg"
+      ],
+      "temp_c": 30.5,
+      "remarks": "Piling finished, on the day the programme said it would. Rig demobilised."
+    },
+    {
+      "date": "2026-10-19",
+      "weather": "Overcast",
+      "rainfall_mm": 0.0,
+      "work_affected": false,
+      "manpower": {
+        "Site manager": 1,
+        "Engineer": 1,
+        "Supervisor": 1,
+        "General worker": 6,
+        "Concretor": 6,
+        "Steel fixer": 4,
+        "Carpenter": 5,
+        "Plant operator": 2
+      },
+      "plant": {
+        "Crawler crane": 1,
+        "Excavator": 2,
+        "Tower crane": 1
+      },
+      "activities": [
+        {
+          "name": "Pile caps",
+          "progress": 45,
+          "note": "9 caps excavated"
+        },
+        {
+          "name": "Ground beams",
+          "progress": 20,
+          "note": "steel fixing started"
+        },
+        {
+          "name": "Ground floor columns",
+          "progress": 0,
+          "note": "setting out done"
+        },
+        {
+          "name": "External drainage",
+          "progress": 45
+        }
+      ],
+      "deliveries": [
+        {
+          "item": "Reinforcement bars T12 and T20",
+          "supplier": "NatSteel",
+          "quantity": "18 t"
+        },
+        {
+          "item": "Drainage pipes 300 mm",
+          "supplier": "Samwoh",
+          "quantity": "24 lengths"
+        }
+      ],
+      "visitors": [],
+      "issues": [],
+      "photos": [
+        "tower-crane.jpg"
+      ],
+      "temp_c": 29.5,
+      "remarks": "Tower crane erected over the weekend and load tested this morning."
+    },
+    {
+      "date": "2026-10-20",
+      "weather": "Heavy rain",
+      "rainfall_mm": 18.6,
+      "work_affected": true,
+      "manpower": {
+        "Site manager": 1,
+        "Engineer": 1,
+        "Supervisor": 1,
+        "General worker": 4,
+        "Concretor": 4,
+        "Steel fixer": 2,
+        "Carpenter": 3,
+        "Plant operator": 1
+      },
+      "plant": {
+        "Crawler crane": 1,
+        "Excavator": 1
+      },
+      "activities": [
+        {
+          "name": "Pile caps",
+          "progress": 50,
+          "note": "no excavation, rain"
+        },
+        {
+          "name": "Ground beams",
+          "progress": 25,
+          "note": "steel fixing under cover only"
+        },
+        {
+          "name": "Ground floor columns",
+          "progress": 0,
+          "note": "setting out washed out, redo tomorrow"
+        },
+        {
+          "name": "External drainage",
+          "progress": 45,
+          "note": "no progress, trenches flooded"
+        }
+      ],
+      "deliveries": [],
+      "visitors": [],
+      "issues": [
+        {
+          "category": "Weather",
+          "description": "Heavy rain all morning, excavation flooded, pumping most of the day"
+        },
+        {
+          "category": "Safety",
+          "description": "Standing water near the live cable route, area barricaded off"
+        }
+      ],
+      "photos": [
+        "flooded-excavation.jpg"
+      ],
+      "temp_c": 27.0,
+      "remarks": "Worst rain day of the fortnight. Half the gang sent home at lunch."
+    },
+    {
+      "date": "2026-10-21",
+      "weather": "Partly cloudy",
+      "rainfall_mm": 0.0,
+      "work_affected": false,
+      "manpower": {
+        "Site manager": 1,
+        "Engineer": 1,
+        "Supervisor": 1,
+        "General worker": 6,
+        "Concretor": 8,
+        "Steel fixer": 5,
+        "Carpenter": 5,
+        "Plant operator": 2
+      },
+      "plant": {
+        "Crawler crane": 1,
+        "Excavator": 2,
+        "Tower crane": 1
+      },
+      "activities": [
+        {
+          "name": "Pile caps",
+          "progress": 75,
+          "note": "15 caps excavated"
+        },
+        {
+          "name": "Ground beams",
+          "progress": 40,
+          "note": "first pour done"
+        },
+        {
+          "name": "Ground floor columns",
+          "progress": 10,
+          "note": "starter bars fixed"
+        },
+        {
+          "name": "External drainage",
+          "progress": 55,
+          "note": "trenches pumped dry, pipe laying resumed"
+        }
+      ],
+      "deliveries": [
+        {
+          "item": "Ready-mix concrete Grade 30",
+          "supplier": "Island Concrete",
+          "quantity": "54 m3"
+        },
+        {
+          "item": "Reinforcement bars T16",
+          "supplier": "NatSteel",
+          "quantity": "10 t"
+        }
+      ],
+      "visitors": [
+        {
+          "name": "Mr Ong",
+          "organisation": "Architect",
+          "purpose": "checked column setting out"
+        }
+      ],
+      "issues": [
+        {
+          "category": "Delivery",
+          "description": "Rebar delivery short 2 tonnes, balance due tomorrow"
+        }
+      ],
+      "photos": [
+        "ground-beam-pour.jpg"
+      ],
+      "temp_c": 30.0
+    },
+    {
+      "date": "2026-10-22",
+      "weather": "Sunny",
+      "rainfall_mm": 0.0,
+      "work_affected": false,
+      "manpower": {
+        "Site manager": 1,
+        "Engineer": 2,
+        "Supervisor": 1,
+        "General worker": 6,
+        "Concretor": 8,
+        "Steel fixer": 5,
+        "Carpenter": 6,
+        "Plant operator": 2
+      },
+      "plant": {
+        "Crawler crane": 1,
+        "Excavator": 2,
+        "Tower crane": 1
+      },
+      "activities": [
+        {
+          "name": "Pile caps",
+          "progress": 95,
+          "note": "19 caps excavated"
+        },
+        {
+          "name": "Ground beams",
+          "progress": 60,
+          "note": "second pour done"
+        },
+        {
+          "name": "Ground floor columns",
+          "progress": 20,
+          "note": "formwork started"
+        },
+        {
+          "name": "External drainage",
+          "progress": 65
+        },
+        {
+          "name": "Backfilling",
+          "progress": 20,
+          "note": "around completed caps"
+        }
+      ],
+      "deliveries": [
+        {
+          "item": "Ready-mix concrete Grade 30",
+          "supplier": "Island Concrete",
+          "quantity": "66 m3"
+        },
+        {
+          "item": "Reinforcement bars T16",
+          "supplier": "NatSteel",
+          "quantity": "2 t"
+        }
+      ],
+      "visitors": [
+        {
+          "name": "BCA officer",
+          "organisation": "BCA",
+          "purpose": "structural inspection, no findings"
+        }
+      ],
+      "issues": [
+        {
+          "category": "Material",
+          "description": "4 pile cap starter bars bent in transit, replaced from stock"
+        }
+      ],
+      "photos": [
+        "column-formwork.jpg"
+      ],
+      "temp_c": 31.5,
+      "remarks": "BCA inspection passed with no findings. The short rebar from yesterday arrived."
+    },
+    {
+      "date": "2026-10-23",
+      "weather": "Light rain",
+      "rainfall_mm": 2.1,
+      "work_affected": false,
+      "manpower": {
+        "Site manager": 1,
+        "Engineer": 1,
+        "Supervisor": 1,
+        "General worker": 5,
+        "Concretor": 5,
+        "Steel fixer": 4,
+        "Carpenter": 4,
+        "Plant operator": 2
+      },
+      "plant": {
+        "Crawler crane": 1,
+        "Excavator": 1,
+        "Tower crane": 1
+      },
+      "activities": [
+        {
+          "name": "Pile caps",
+          "progress": 100,
+          "note": "all caps done"
+        },
+        {
+          "name": "Ground beams",
+          "progress": 75,
+          "note": "third pour done"
+        },
+        {
+          "name": "Ground floor columns",
+          "progress": 30,
+          "note": "first lift poured"
+        },
+        {
+          "name": "External drainage",
+          "progress": 70
+        },
+        {
+          "name": "Backfilling",
+          "progress": 50,
+          "note": "half the caps backfilled"
+        }
+      ],
+      "deliveries": [
+        {
+          "item": "Ready-mix concrete Grade 30",
+          "supplier": "Island Concrete",
+          "quantity": "48 m3"
+        }
+      ],
+      "visitors": [
+        {
+          "name": "Ms Tan",
+          "organisation": "Resident Engineer",
+          "purpose": "weekly site walk"
+        }
+      ],
+      "issues": [
+        {
+          "category": "Labour",
+          "description": "3 concretors absent, pour rescheduled to Monday"
+        },
+        {
+          "category": "Neighbour",
+          "description": "Resident complained about 7am piling noise, start moved to 8am"
+        }
+      ],
+      "photos": [
+        "column-pour.jpg"
+      ],
+      "temp_c": 29.0,
+      "remarks": "Pile caps finished. The pour that was planned for today moves to Monday."
+    }
+  ]
+}
