@@ -1,0 +1,98 @@
+{
+  "days": 10,
+  "first_date": "2026-10-12",
+  "last_date": "2026-10-23",
+  "total_manpower_days": 258,
+  "manpower_by_trade": {
+    "Concretor": 65,
+    "General worker": 56,
+    "Steel fixer": 41,
+    "Carpenter": 31,
+    "Plant operator": 19,
+    "Bar bender": 14,
+    "Engineer": 12,
+    "Site manager": 10,
+    "Supervisor": 10
+  },
+  "plant_by_item": {
+    "Excavator": 13,
+    "Crawler crane": 10,
+    "Piling rig": 5,
+    "Tower crane": 4
+  },
+  "total_rainfall_mm": 24.9,
+  "rain_days": 3,
+  "work_affected_days": 2,
+  "weather_counts": {
+    "Sunny": 3,
+    "Partly cloudy": 2,
+    "Light rain": 2,
+    "Cloudy": 1,
+    "Overcast": 1,
+    "Heavy rain": 1
+  },
+  "deliveries": 14,
+  "visitors": 6,
+  "photos": 12,
+  "issues_total": 9,
+  "issues_by_category": {
+    "Weather": 2,
+    "Delivery": 2,
+    "Plant": 1,
+    "Safety": 1,
+    "Material": 1,
+    "Labour": 1,
+    "Neighbour": 1
+  },
+  "activity_progress": [
+    {
+      "name": "Pile caps",
+      "first_date": "2026-10-14",
+      "first": 5.0,
+      "last_date": "2026-10-23",
+      "last": 100.0,
+      "change": 95.0
+    },
+    {
+      "name": "Ground beams",
+      "first_date": "2026-10-16",
+      "first": 10.0,
+      "last_date": "2026-10-23",
+      "last": 75.0,
+      "change": 65.0
+    },
+    {
+      "name": "Bored piling",
+      "first_date": "2026-10-12",
+      "first": 40.0,
+      "last_date": "2026-10-16",
+      "last": 100.0,
+      "change": 60.0
+    },
+    {
+      "name": "External drainage",
+      "first_date": "2026-10-12",
+      "first": 10.0,
+      "last_date": "2026-10-23",
+      "last": 70.0,
+      "change": 60.0
+    },
+    {
+      "name": "Ground floor columns",
+      "first_date": "2026-10-19",
+      "first": 0.0,
+      "last_date": "2026-10-23",
+      "last": 30.0,
+      "change": 30.0
+    },
+    {
+      "name": "Backfilling",
+      "first_date": "2026-10-22",
+      "first": 20.0,
+      "last_date": "2026-10-23",
+      "last": 50.0,
+      "change": 30.0
+    }
+  ],
+  "project": "Block A, 4-storey residential, 48 units (sample)"
+}
